@@ -16,12 +16,19 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 ## 💻 Program
 a=(11 == True)
+
 b=(5==False)
+
 c=True+54
+
 d=False+7
+
 print(f"a is {a}")
+
 print(f"b is {b}")
+
 print(f"c: {c}")
+
 print(f"d: {d}")
 
 ## Output
